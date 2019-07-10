@@ -5,8 +5,8 @@ Welcome to the wiki for the digital Student Handbook. This wiki is populated wit
 #### Basic
 
 - [Getting started (on your own computer)](Getting-Started)
-- How continuous integration (CI) works
-- How the repository is structured
+- [How continuous integration (CI) works](Continuous-Integration)
+- [How the repository is structured](Repo-Structure)
 - Making edits and changes to the handbook (reStructuredText / HTML)
 
 #### Advanced
