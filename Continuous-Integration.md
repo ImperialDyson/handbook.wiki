@@ -1,0 +1,1 @@
+The handbook is configured with continuous integration. This means that whenever changes are made, these changes are reflected in the online version of the handbook automatically, without any individual needing to deploy an update.
