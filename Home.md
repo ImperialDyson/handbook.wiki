@@ -7,14 +7,14 @@ Welcome to the wiki for the digital Student Handbook. This wiki is populated wit
 - [Getting started (on your own computer)](Getting-Started)
 - [How continuous integration (CI) works](Continuous-Integration)
 - [How the repository is structured](Repo-Structure)
-- Making edits and changes to the handbook (reStructuredText / HTML)
+- [Making edits and changes to the handbook (reStructuredText / HTML)](Making-Edits)
 
 #### Advanced
 
-- ReadtheDocs configuration
-- Domain configuration
-- Repository configuration
-- Site customisation & styling
+- ReadtheDocs configuration (Coming soon...)
+- Domain configuration (Coming soon...)
+- Repository configuration (Coming soon...)
+- Site customisation & styling (Coming soon...)
 
 #### Resources
 
