@@ -1,8 +1,22 @@
-Welcome to the handbook wiki. More content soon.
+Welcome to the wiki for the digital Student Handbook. This wiki is populated with information on how to onboard as a maintainer and useful resources and explanations for how the project works.
 
-### Local installation
+## Contents
 
-To build the documentation, execute:
+#### Basic
 
-    pip3 install --user -r requirements.txt
-    make html
+- [Getting setup (on your own computer)](Getting-Started.md)
+- How continuous integration (CI) works
+- How the repository is structured
+- Making edits and changes to the handbook (reStructuredText / HTML)
+
+#### Advanced
+
+- ReadtheDocs configuration
+- Domain configuration
+- Repository configuration
+- Site customisation & styling
+
+#### Resources
+
+- [reStructuredText Markup Specification](http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html)
+- [The Sphinx Homepage](http://www.sphinx-doc.org/en/master/index.html)
