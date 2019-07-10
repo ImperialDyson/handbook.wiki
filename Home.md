@@ -4,7 +4,7 @@ Welcome to the wiki for the digital Student Handbook. This wiki is populated wit
 
 #### Basic
 
-- [Getting setup (on your own computer)](Getting-Started.md)
+- [Getting setup (on your own computer)](../Getting-Started.md)
 - How continuous integration (CI) works
 - How the repository is structured
 - Making edits and changes to the handbook (reStructuredText / HTML)
