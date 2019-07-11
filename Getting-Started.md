@@ -38,4 +38,4 @@ Any changes that exist on the GitHub copy of the repository that aren't yet on y
    make html
    ```
 
-   The site should have built without errors. The static files should be located in the `/source/_build/html/` directory.
+   The site should have built without errors. The static files should be located in the `/build/html/` directory.
